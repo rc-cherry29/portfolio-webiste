@@ -1,0 +1,26 @@
+
+.rc{
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.rc span{
+    color: #00adb5;
+}
+
+.btn{
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #00adb5;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+
+}
+.btn:hover {
+    transform: scale(1.05);
+}
